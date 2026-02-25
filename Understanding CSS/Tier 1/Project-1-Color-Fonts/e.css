@@ -1,0 +1,23 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: rgb(190, 128, 128);
+  border-color: blanchedalmond;
+}
+
+.card {
+  border-color: salmon;;
+  border:20px solid sandybrown;
+  padding:20px;
+  height: 200px;
+}
+
+button {
+color: tomato;
+font-size: larger;
+background-color: green;
+}
+
+p {
+  color:darkorange;
+  font-size: x-large;
+}
